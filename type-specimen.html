@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Aykiz — Type Specimen Compare</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="exports/aykiz-icon-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="tokens.css" />
+<style>
+  /* Specimen scope: body samples must read in Geist (the locked body face),
+     independent of the brand-book tokens.css which sets body to Garamond. */
+  :root { --f-body: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  body { background: var(--cream); padding: 64px 0; }
+  .container { max-width: 1400px; margin: 0 auto; padding: 0 56px; }
+  h1 { font-family: var(--f-body); font-weight: 600; font-size: 22px; letter-spacing: -0.01em; margin: 0; }
+  .lede { color: var(--ink-soft); max-width: 700px; margin: 14px 0 56px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  .col {
+    background: var(--cream-2);
+    border: 1px solid var(--line);
+    border-radius: var(--r-3);
+    padding: 36px 32px;
+    display: flex; flex-direction: column; gap: 26px;
+    min-height: 100%;
+  }
+  .col h2 {
+    font-family: var(--f-body); font-weight: 500; font-size: 14px;
+    letter-spacing: 0.18em; text-transform: uppercase; margin: 0;
+    color: var(--ink-soft);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .col h2 .name {
+    font-family: var(--f-body); font-weight: 600; font-size: 13px; color: var(--ink);
+    letter-spacing: 0.04em;
+  }
+  .row { border-top: 1px solid var(--line); padding-top: 18px; }
+  .row + .row { margin-top: 4px; }
+  .meta {
+    font-family: var(--f-mono); font-size: 10px; opacity: 0.55;
+    letter-spacing: 0.05em; margin-bottom: 10px;
+    display: flex; justify-content: space-between;
+  }
+  .display { line-height: 0.95; letter-spacing: -0.02em; }
+  .display em { font-style: italic; opacity: 0.7; }
+  .body-sample {
+    font-family: var(--f-body); font-size: 14px; line-height: 1.6; color: var(--ink-soft);
+  }
+  .quote {
+    font-style: italic; line-height: 1.2; letter-spacing: -0.01em;
+  }
+  .tag { display: inline-block; font-family: var(--f-mono); font-size: 10px; padding: 4px 10px; border-radius: var(--r-pill); background: var(--teal-pale); color: var(--teal-deep); }
+  /* Three families bound to per-column variables */
+  .eb       { --f-display: 'EB Garamond', serif; }
+  .cormorant{ --f-display: 'Cormorant', serif; }
+  .fraunces { --f-display: 'Fraunces', serif; }
+
+  .display, .row { font-family: var(--f-display); }
+
+  /* Hero specimen banner */
+  .hero {
+    background: var(--ink); color: var(--cream); border-radius: var(--r-3);
+    padding: 48px; margin-bottom: 36px; position: relative; overflow: hidden;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0; background-image: url(assets/aykiz-pattern-teal.png);
+    background-size: cover; mix-blend-mode: screen; opacity: 0.22;
+  }
+  .hero-grid {
+    position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px;
+  }
+  .hero-grid .item {
+    border-left: 1px solid rgba(246,242,235,0.18);
+    padding-left: 28px;
+  }
+  .hero-grid .item:first-child { border-left: none; padding-left: 0; }
+  .hero-grid .display {
+    font-size: 92px; line-height: 0.9;
+  }
+  .hero-grid .small {
+    font-family: var(--f-mono); font-size: 11px; opacity: 0.6; letter-spacing: 0.06em;
+    text-transform: uppercase; margin-bottom: 18px;
+  }
+
+  /* Footer micro-row */
+  .scale-row {
+    display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap;
+  }
+  .scale-row > span { font-family: var(--f-display); }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Type Specimen · EB Garamond · Cormorant · Fraunces</h1>
+  <p class="lede body-l" style="color: var(--ink-soft); max-width: 700px;">
+    Same words, same scale, same cream. Geist sits below each headline so you see the actual pairing. The question to answer: which one feels most like a quiet brand named after a daughter — not which is most elegant in isolation.
+  </p>
+
+  <!-- HERO: brand lockup in each face on inked ground -->
+  <div class="hero">
+    <div class="hero-pattern"></div>
+    <div class="hero-grid">
+      <div class="item eb">
+        <div class="small">01 · EB Garamond</div>
+        <div class="display">Aykiz<br><em>Intelligence.</em></div>
+      </div>
+      <div class="item cormorant">
+        <div class="small">02 · Cormorant</div>
+        <div class="display">Aykiz<br><em>Intelligence.</em></div>
+      </div>
+      <div class="item fraunces">
+        <div class="small">03 · Fraunces</div>
+        <div class="display">Aykiz<br><em>Intelligence.</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detailed compare grid -->
+  <div class="grid">
+    <!-- EB GARAMOND -->
+    <div class="col eb">
+      <h2>EB Garamond <span class="name">Aa Aa</span></h2>
+      <div class="row">
+        <div class="meta"><span>Display · 88</span><span>weight 400</span></div>
+        <div class="display" style="font-size:88px;">Aa</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Headline · 56</span><span>regular</span></div>
+        <div class="display" style="font-size:56px;">A small book<br><em>about a quiet identity.</em></div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Subhead · 32</span><span>regular</span></div>
+        <div class="display" style="font-size:32px;">Thinking, refined.</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Pull quote · 22</span><span>italic</span></div>
+        <div class="display quote" style="font-size:22px;">
+          "She is named after a daughter, and we mean it that way."
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Body · Geist 14/24</span><span>—</span></div>
+        <p class="body-sample">
+          Aykiz lives on your phone first. It works offline, remembers what you pin, and forgets what you don't. There is one button. There is no settings page.
+        </p>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Numerals · old-style</span><span>—</span></div>
+        <div class="scale-row" style="font-feature-settings:'onum';">
+          <span style="font-size:32px;">0 1 2 3 4 5 6 7 8 9</span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Verdict</span><span>—</span></div>
+        <p class="body-sample" style="color:var(--ink);">
+          The literary default. Warm, unfussy, holds up at any size. Italic is a real italic (calligraphic), not a slant. <span class="tag">Most "named after a daughter"</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- CORMORANT -->
+    <div class="col cormorant">
+      <h2>Cormorant <span class="name">Aa Aa</span></h2>
+      <div class="row">
+        <div class="meta"><span>Display · 88</span><span>weight 400</span></div>
+        <div class="display" style="font-size:88px;">Aa</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Headline · 56</span><span>regular</span></div>
+        <div class="display" style="font-size:56px;">A small book<br><em>about a quiet identity.</em></div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Subhead · 32</span><span>regular</span></div>
+        <div class="display" style="font-size:32px;">Thinking, refined.</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Pull quote · 22</span><span>italic</span></div>
+        <div class="display quote" style="font-size:22px;">
+          "She is named after a daughter, and we mean it that way."
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Body · Geist 14/24</span><span>—</span></div>
+        <p class="body-sample">
+          Aykiz lives on your phone first. It works offline, remembers what you pin, and forgets what you don't. There is one button. There is no settings page.
+        </p>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Small size · 16</span><span>weight 500</span></div>
+        <p style="font-family:var(--f-display); font-size:16px; line-height:1.4;">
+          Watch the hairlines — at 16px the high contrast can break up. Use only at 24px and above.
+        </p>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Verdict</span><span>—</span></div>
+        <p class="body-sample" style="color:var(--ink);">
+          More architectural than EB — almost couture. Beautiful at 56+, fragile below 24.
+          <span class="tag" style="background:#FFE5D6;color:#8a4a16;">Watch small sizes</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- FRAUNCES -->
+    <div class="col fraunces">
+      <h2>Fraunces <span class="name">Aa Aa</span></h2>
+      <div class="row">
+        <div class="meta"><span>Display · 88</span><span>variable</span></div>
+        <div class="display" style="font-size:88px; font-variation-settings: 'opsz' 144, 'SOFT' 50, 'WONK' 1;">Aa</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Headline · 56</span><span>opsz 144 · soft 50</span></div>
+        <div class="display" style="font-size:56px; font-variation-settings: 'opsz' 144, 'SOFT' 50;">A small book<br><em>about a quiet identity.</em></div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Subhead · 32</span><span>opsz 36 · soft 30</span></div>
+        <div class="display" style="font-size:32px; font-variation-settings: 'opsz' 36, 'SOFT' 30;">Thinking, refined.</div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Pull quote · 22</span><span>italic · soft 100</span></div>
+        <div class="display quote" style="font-size:22px; font-variation-settings: 'opsz' 24, 'SOFT' 100, 'WONK' 1;">
+          "She is named after a daughter, and we mean it that way."
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Body · Geist 14/24</span><span>—</span></div>
+        <p class="body-sample">
+          Aykiz lives on your phone first. It works offline, remembers what you pin, and forgets what you don't. There is one button. There is no settings page.
+        </p>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Soft axis · 0 / 50 / 100</span><span>variable</span></div>
+        <div class="scale-row">
+          <span style="font-size:36px; font-variation-settings: 'opsz' 36, 'SOFT' 0;">Aa</span>
+          <span style="font-size:36px; font-variation-settings: 'opsz' 36, 'SOFT' 50;">Aa</span>
+          <span style="font-size:36px; font-variation-settings: 'opsz' 36, 'SOFT' 100, 'WONK' 1;">Aa</span>
+        </div>
+        <p class="body-sample" style="margin-top:8px;">Sharp, soft, wonky. Same family, three personalities. Lock one axis for the brand.</p>
+      </div>
+      <div class="row">
+        <div class="meta"><span>Verdict</span><span>—</span></div>
+        <p class="body-sample" style="color:var(--ink);">
+          The control freak's choice. You can dial it to feel exactly as quirky or as buttoned-up as you need.
+          <span class="tag" style="background:var(--teal-pale);color:var(--teal-deep);">Most flexible</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trade-off summary -->
+  <div style="margin-top:48px; background:var(--cream-2); border:1px solid var(--line); border-radius: var(--r-3); padding:32px 40px;">
+    <div class="h-eyebrow">Trade-off summary</div>
+    <div style="display:grid; grid-template-columns: 140px repeat(3, 1fr); gap: 14px 24px; margin-top:18px; font-family:var(--f-body); font-size:14px; align-items:baseline;">
+      <div class="caption">Personality</div>
+      <div>Honest, warm, literary</div>
+      <div>Elegant, slender, formal</div>
+      <div>Variable, editorial, modern</div>
+      <div class="caption">Best at size</div>
+      <div>Any (16–144)</div>
+      <div>24+</div>
+      <div>Any (axis-aware)</div>
+      <div class="caption">Italic</div>
+      <div>True calligraphic</div>
+      <div>True italic, sharp</div>
+      <div>True italic + soft axis</div>
+      <div class="caption">Risk</div>
+      <div>"Looks like a book"</div>
+      <div>Breaks under 24px</div>
+      <div>Easy to over-style</div>
+      <div class="caption">My pick</div>
+      <div style="font-family:var(--f-body); font-weight:600;">★ EB Garamond — closest to the brief.</div>
+      <div>Save for editorial moments.</div>
+      <div>Pick if you want a system, not a face.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
